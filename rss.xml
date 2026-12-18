@@ -34,11 +34,11 @@
       <description>Understand data analytics with simple examples and common tools.</description>
     </item>
     <item>
-      <title>Ecommerce Business Performance Analysis</title>
-      <link>https://datainsidelab.com/projects/ecommerce-business-performance-analysis.html</link>
-      <guid>https://datainsidelab.com/projects/ecommerce-business-performance-analysis.html</guid>
+      <title>Olist E-Commerce Analytics Dashboard</title>
+      <link>https://datainsidelab.com/projects/olist-ecommerce-analytics-dashboard.html</link>
+      <guid>https://datainsidelab.com/projects/olist-ecommerce-analytics-dashboard.html</guid>
       <pubDate>Tue, 02 Jun 2026 00:00:00 +0530</pubDate>
-      <description>A Power BI project case study for ecommerce business performance analysis.</description>
+      <description>An end-to-end Power BI analytics case study built on the Olist Brazilian ecommerce dataset with DAX time intelligence and business recommendations.</description>
     </item>
   </channel>
 </rss>

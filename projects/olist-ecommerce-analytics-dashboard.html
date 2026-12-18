@@ -5,6 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Olist E-Commerce Analytics Dashboard | DataInsideLab</title>
     <meta name="description" content="A Power BI case study analyzing ecommerce sales, customers, revenue, and geographic trends using the Olist dataset.">
+    <meta name="theme-color" content="#0f766e">
+    <meta property="og:title" content="Olist E-Commerce Analytics Dashboard | DataInsideLab">
+    <meta property="og:description" content="End-to-end Power BI case study covering Power Query ETL, semantic modeling, DAX measures, and business insights.">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="/projects/overview.png">
     <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/styles.css">
     <link rel="stylesheet" href="/article.css">
@@ -32,12 +37,12 @@
         <h1>Olist E-Commerce Analytics Dashboard</h1>
         <p class="article-lead">An end-to-end ecommerce analytics dashboard built using Power BI to analyze revenue, customer behavior, geographic performance, and business growth trends.</p>
 
-        <div style="display:flex;gap:12px;flex-wrap:wrap;margin:24px 0;">
-          <a href="https://github.com/Amarnath794" target="_blank" class="button primary">View GitHub Profile</a>
-          <a href="https://github.com/Amarnath794/ecommerce-business-performance-analysis" target="_blank" class="button outline">Explore Project Repository</a>
+        <div class="project-cta-row">
+          <a href="https://github.com/Amarnath794" target="_blank" rel="noopener noreferrer" class="button primary">View GitHub Profile</a>
+          <a href="https://github.com/Amarnath794/ecommerce-business-performance-analysis" target="_blank" rel="noopener noreferrer" class="button outline">Explore Project Repository</a>
         </div>
 
-        <img src="/projects/overview.png" alt="Olist Ecommerce Dashboard Overview" style="max-width:100%;border-radius:12px;margin:24px 0;box-shadow:0 4px 14px rgba(0,0,0,0.12);">
+        <img src="/projects/overview.png" alt="Olist Ecommerce Dashboard Overview">
 
         <h2>Project overview</h2>
         <p>
@@ -64,8 +69,7 @@
           One of the core strengths of this project is the semantic modeling and advanced DAX implementation used to build business KPIs, time intelligence reporting, revenue calculations, and customer analytics.
         </p>
 
-<pre style="background:#111827;color:#f9fafb;padding:18px;border-radius:12px;overflow:auto;line-height:1.6;margin:24px 0;">
-Total Revenue =
+<pre><code>Total Revenue =
 SUM(order_items[price])
 
 Completed Orders =
@@ -106,8 +110,7 @@ Monthly Revenue =
 CALCULATE(
     [Total Revenue],
     DATESMTD(calendar[date])
-)
-</pre>
+)</code></pre>
 
         <p>
           The dashboard uses advanced DAX functions including CALCULATE, DATEADD, ALL, VAR, RETURN, DIVIDE, ISBLANK, and DISTINCTCOUNT to build scalable analytical measures and dynamic business reporting.
@@ -119,7 +122,7 @@ CALCULATE(
 
         <h2>Revenue analysis dashboard</h2>
 
-        <img src="/projects/revenue.png" alt="Revenue Analysis Dashboard" style="width:100%;border-radius:12px;margin:24px 0;box-shadow:0 4px 14px rgba(0,0,0,0.12);">
+        <img src="/projects/revenue.png" alt="Revenue Analysis Dashboard">
 
         <p>
           This dashboard section focuses on revenue performance, monthly sales trends, category contribution, and payment insights. It helps identify revenue growth opportunities and high-performing business segments.
@@ -127,7 +130,7 @@ CALCULATE(
 
         <h2>Orders and customer analytics</h2>
 
-        <img src="/projects/orders-customers.png" alt="Orders and Customer Dashboard" style="width:100%;border-radius:12px;margin:24px 0;box-shadow:0 4px 14px rgba(0,0,0,0.12);">
+        <img src="/projects/orders-customers.png" alt="Orders and Customer Dashboard">
 
         <p>
           The customer analytics dashboard highlights customer behavior, repeat purchases, order distribution, and engagement patterns. The analysis helps understand customer retention and business growth performance.
@@ -135,7 +138,7 @@ CALCULATE(
 
         <h2>Geographic insights</h2>
 
-        <img src="/projects/geographic-insights.png" alt="Geographic Insights Dashboard" style="width:100%;border-radius:12px;margin:24px 0;box-shadow:0 4px 14px rgba(0,0,0,0.12);">
+        <img src="/projects/geographic-insights.png" alt="Geographic Insights Dashboard">
 
         <p>
           Geographic analysis provides insights into state-wise revenue, regional demand, and delivery performance. These insights can support market expansion and operational optimization decisions.
@@ -143,7 +146,7 @@ CALCULATE(
 
         <h2>Time intelligence analysis</h2>
 
-        <img src="/projects/time-intelligence.png" alt="Time Intelligence Dashboard" style="width:100%;border-radius:12px;margin:24px 0;box-shadow:0 4px 14px rgba(0,0,0,0.12);">
+        <img src="/projects/time-intelligence.png" alt="Time Intelligence Dashboard">
 
         <p>
           Time-based analysis was implemented using DAX measures and moving average calculations to track monthly performance, seasonal trends, and business growth patterns over time.
@@ -151,7 +154,7 @@ CALCULATE(
 
         <h2>Business recommendations</h2>
 
-        <img src="/projects/business-recommendations.png" alt="Business Recommendations Dashboard" style="width:100%;border-radius:12px;margin:24px 0;box-shadow:0 4px 14px rgba(0,0,0,0.12);">
+        <img src="/projects/business-recommendations.png" alt="Business Recommendations Dashboard">
 
         <p>
           The final dashboard summarizes business recommendations and strategic insights derived from the analysis. These recommendations help stakeholders identify improvement areas and make data-driven decisions.
@@ -159,7 +162,7 @@ CALCULATE(
 
         <h2>Data model and semantic design</h2>
 
-        <img src="/projects/Schema.png" alt="Power BI Data Model" style="width:100%;border-radius:12px;margin:24px 0;box-shadow:0 4px 14px rgba(0,0,0,0.12);">
+        <img src="/projects/Schema.png" alt="Power BI Data Model">
 
         <p>
           The project includes a structured Power BI semantic model with multiple related tables for orders, customers, products, sellers, and payments. Relationships and DAX calculations were designed to support efficient reporting and accurate KPI calculations.
@@ -192,6 +195,22 @@ CALCULATE(
           <p><strong>Focus:</strong> Revenue, Customers, Geography, Time Intelligence</p>
         </div>
       </article>
+
+      <section class="article-footer-cta" aria-label="Continue exploring">
+        <div>
+          <h2>Explore more from DataInsideLab</h2>
+          <p>Read practical SQL, Python, and AI guides or browse all portfolio work.</p>
+        </div>
+        <div class="article-footer-actions">
+          <a class="button primary" href="/articles.html">Read articles</a>
+          <a class="button outline" href="/projects.html">All projects</a>
+        </div>
+      </section>
     </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 DataInsideLab. All rights reserved.</p>
+      <p><a href="/rss.xml">RSS feed</a> &middot; <a href="https://github.com/Amarnath794" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+    </footer>
   </body>
 </html>
