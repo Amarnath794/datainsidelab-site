@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>India Data &amp; AI Job Market Dashboard (Dec 2026) | DataInsideLab</title>
+    <meta name="description" content="Interactive 2026 India job market dashboard comparing Data Engineer, Data Analyst, Business Analyst, Data Scientist, ML Engineer, and AI Engineer roles across Hyderabad, Bengaluru, Pune, Mumbai, Noida, and Chennai—with salary bands, cost-of-living calculator, 52 official employer career links, and weekly-filtered portal apply redirects.">
+    <meta name="theme-color" content="#0f766e">
+    <meta property="og:title" content="India Data &amp; AI Job Market Dashboard (Dec 2026) | DataInsideLab">
+    <meta property="og:description" content="Compare 6 data &amp; AI roles across 6 Indian tech hubs with skills demand, salary benchmarks, savings calculator, and direct links to official career pages and job portals.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="/assets/datainsidelab-hero.jpg">
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/projects/job-market-dashboard.css">
+    <link rel="alternate" type="application/rss+xml" title="DataInsideLab RSS" href="/rss.xml">
+    <script type="text/javascript">
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "x0rsfiw8zh");
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="DataInsideLab home">
+        <span class="brand-mark">D</span>
+        <span>DataInsideLab</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="/articles.html">Articles</a>
+        <a href="/projects.html">Projects</a>
+        <a href="/projects/india-data-ai-job-market-dashboard.html" style="color: var(--teal); font-weight: 700;">Job Market</a>
+        <a href="/#about">About</a>
+      </nav>
+    </header>
+
+    <main class="dm-wrap">
+      <!-- Intro -->
+      <section class="dm-hero">
+        <div class="dm-back-row">
+          <a href="/projects.html">&larr; Back to Projects</a>
+          <div class="dm-badges">
+            <span class="dm-badge teal">Snapshot Week: Dec 15–22, 2026</span>
+            <span class="dm-badge">6 Roles &times; 6 Cities</span>
+            <span class="dm-badge amber">52 Official Employers + Live Portals</span>
+          </div>
+        </div>
+        <h1>India Data &amp; AI Job Market Dashboard</h1>
+        <p class="dm-hero-sub">
+          Compare <strong>Data Engineer, Data Analyst, Business Analyst, Data Scientist, ML Engineer,</strong> and <strong>AI Engineer</strong> roles across <strong>Hyderabad, Bengaluru, Pune, Mumbai, Noida,</strong> and <strong>Chennai</strong>. Explore synthesized skills benchmarks, seniority trends, three-tier salary bands, take-home savings across cities, and jump directly to official employer career sites and date-filtered job portals to apply. Updated weekly (excluding the latest 2 days).
+        </p>
+      </section>
+
+      <!-- Global Role, City & Weekly Date-Window Filters -->
+      <section class="dm-global-filters mobile-collapsed" id="dm-global-filters" aria-label="Global role, city, and weekly date filters">
+        <button type="button" class="dm-filter-toggle" id="dm-filter-toggle" aria-expanded="false">
+          <span id="dm-filter-toggle-label">Filters: All Roles · All Cities · 7d</span>
+          <span>Adjust ▾</span>
+        </button>
+        <div class="dm-filter-group">
+          <span class="dm-filter-label">Role</span>
+          <div class="dm-chip-row" id="dm-role-chips"></div>
+        </div>
+        <div class="dm-filter-group">
+          <span class="dm-filter-label">City</span>
+          <div class="dm-chip-row" id="dm-city-chips"></div>
+        </div>
+        <div class="dm-filter-group">
+          <span class="dm-filter-label">Dates</span>
+          <div class="dm-seg" role="group" aria-label="Weekly freshness filter for portal apply links">
+            <button type="button" class="dm-window-btn active" data-days="7">Last 7 Days (Weekly)</button>
+            <button type="button" class="dm-window-btn" data-days="15">Last 15 Days</button>
+            <button type="button" class="dm-window-btn" data-days="30">Last 30 Days</button>
+            <button type="button" class="dm-window-btn" data-days="all">All Dates</button>
+          </div>
+          <span style="font-size:0.74rem; color:var(--muted);">Applies to outbound Naukri, LinkedIn &amp; Indeed links</span>
+        </div>
+      </section>
+
+      <!-- Navigation Tabs -->
+      <div class="dm-tabs-wrap">
+        <nav class="dm-tabs" role="tablist" aria-label="Dashboard sections">
+          <button type="button" class="dm-tab active" role="tab" aria-selected="true" data-tab="overview">Overview</button>
+          <button type="button" class="dm-tab" role="tab" aria-selected="false" data-tab="skills">Skills &amp; Stack</button>
+          <button type="button" class="dm-tab" role="tab" aria-selected="false" data-tab="experience">Experience &amp; Seniority</button>
+          <button type="button" class="dm-tab" role="tab" aria-selected="false" data-tab="salary">Salary &amp; Calculator</button>
+          <button type="button" class="dm-tab" role="tab" aria-selected="false" data-tab="companies">Employers (<span class="dm-tab-count" id="dm-tab-comp-count">52</span>)</button>
+          <button type="button" class="dm-tab" role="tab" aria-selected="false" data-tab="apply">Apply Hub &amp; Portals (<span class="dm-tab-count">36</span>)</button>
+        </nav>
+      </div>
+
+      <!-- ==================== TAB 1: OVERVIEW ==================== -->
+      <section id="dm-panel-overview" class="dm-panel active dm-stack">
+        <div class="dm-kpi-grid">
+          <div class="dm-kpi">
+            <span class="dm-kpi-label">Share of Live Tech Postings</span>
+            <span class="dm-kpi-val" id="dm-kpi-share">~25.9%</span>
+            <span class="dm-kpi-accent" id="dm-kpi-share-sub">DA 13.5% · DE 8.0% · DS 4.4%</span>
+            <span class="dm-kpi-src" id="dm-kpi-share-src">PrepNPlaced 2026 live tech corpus</span>
+          </div>
+          <div class="dm-kpi">
+            <span class="dm-kpi-label">6-Hub Tech Postings Volume</span>
+            <span class="dm-kpi-val" id="dm-kpi-vol">14,857</span>
+            <span class="dm-kpi-accent muted" id="dm-kpi-vol-sub">Across 6 hubs (BLR holds 45.6%)</span>
+            <span class="dm-kpi-src"><a href="https://prepnplaced.com/" target="_blank" rel="noopener noreferrer nofollow" style="color:var(--teal); text-decoration:none; font-weight:600;">PrepNPlaced ↗</a> 2026 city snapshot</span>
+          </div>
+          <div class="dm-kpi">
+            <span class="dm-kpi-label" id="dm-kpi-med-label">Mid-Level Salary Benchmark</span>
+            <span class="dm-kpi-val" id="dm-kpi-med">₹9L – ₹25L</span>
+            <span class="dm-kpi-accent muted" id="dm-kpi-med-sub">National medians across data &amp; AI</span>
+            <span class="dm-kpi-src"><a href="https://paymetriclabs.com/" target="_blank" rel="noopener noreferrer nofollow" style="color:var(--teal); text-decoration:none; font-weight:600;">PayMetric Labs ↗</a> / 2026 bands</span>
+          </div>
+          <div class="dm-kpi">
+            <span class="dm-kpi-label">Official Career Portals</span>
+            <span class="dm-kpi-val" id="dm-kpi-emp-count">52</span>
+            <span class="dm-kpi-accent" id="dm-kpi-emp-sub">All 6 roles · All 6 cities</span>
+            <span class="dm-kpi-src"><button type="button" class="dm-link-btn" onclick="dmSwitchTab('apply')">Open Apply Hub &rarr;</button></span>
+          </div>
+        </div>
+
+        <div class="dm-grid-2">
+          <div class="dm-card">
+            <div class="dm-card-head">
+              <div>
+                <h2>Tech Hiring Volume by City (PrepNPlaced 2026)</h2>
+                <p class="dm-sub">Click any city bar to filter the entire dashboard. Note: Gurugram tracks separately (~1,043 NCR postings).</p>
+              </div>
+            </div>
+            <div id="dm-ov-city-vol"></div>
+            <p class="dm-note">Summary figures cited from <a href="https://prepnplaced.com/" target="_blank" rel="noopener noreferrer nofollow" style="color:var(--teal); font-weight:600;">PrepNPlaced</a> 2026 India Tech Hiring Report. Bengaluru leads with more postings than Hyderabad, Pune, and Mumbai combined. Strictly remote roles make up under 1% of indexed postings.</p>
+          </div>
+
+          <div class="dm-card">
+            <div class="dm-card-head">
+              <div>
+                <h2 id="dm-ov-skills-title">Top Core Skills &amp; Market Seniority</h2>
+                <p class="dm-sub">Core required mentions alongside India’s overall tech seniority mix.</p>
+              </div>
+              <button type="button" class="dm-link-btn" onclick="dmSwitchTab('skills')">Explore all skills &rarr;</button>
+            </div>
+            <div class="dm-snapshot-split">
+              <div id="dm-ov-skills"></div>
+              <div class="dm-donut-box" id="dm-ov-donut"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dm-card">
+          <div class="dm-card-head">
+            <div>
+              <h2>Role Snapshots (Click to Filter)</h2>
+              <p class="dm-sub">National mid-level benchmarks and seniority profiles across all six data &amp; AI tracks.</p>
+            </div>
+          </div>
+          <div class="dm-grid-3" id="dm-ov-roles-strip"></div>
+        </div>
+
+        <div class="dm-card">
+          <div class="dm-card-head">
+            <div>
+              <h2>Six Tech Hub Profiles</h2>
+              <p class="dm-sub">Comparing postings volume, <a href="https://www.numbeo.com/" target="_blank" rel="noopener noreferrer nofollow" style="color:var(--teal); font-weight:600;">Numbeo</a> 1 BHK rent (outside centre), state Professional Tax, and core employer ecosystems.</p>
+            </div>
+            <button type="button" class="dm-link-btn" onclick="dmSwitchTab('salary')">Compare take-home pay &rarr;</button>
+          </div>
+          <div class="dm-grid-3" id="dm-ov-cities-grid"></div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 2: SKILLS & STACK ==================== -->
+      <section id="dm-panel-skills" class="dm-panel dm-stack">
+        <div class="dm-card" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px;">
+            <span class="dm-filter-label" style="margin:0;">Role Stack:</span>
+            <div class="dm-seg" id="dm-skill-role-btns"></div>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
+            <button type="button" class="dm-chip dm-skill-cat-btn active" data-cat="all">All</button>
+            <button type="button" class="dm-chip dm-skill-cat-btn" data-cat="Core">Core</button>
+            <button type="button" class="dm-chip dm-skill-cat-btn" data-cat="Cloud/Infra">Cloud/Infra</button>
+            <button type="button" class="dm-chip dm-skill-cat-btn" data-cat="Data/BI">Data/BI</button>
+            <button type="button" class="dm-chip dm-skill-cat-btn" data-cat="ML/GenAI">ML/GenAI</button>
+            <button type="button" class="dm-chip dm-skill-cat-btn" data-cat="Process">Process</button>
+          </div>
+        </div>
+
+        <div class="dm-grid-2-1">
+          <div class="dm-card">
+            <div class="dm-card-head">
+              <div>
+                <h2 id="dm-skills-title">Skill Demand Frequency</h2>
+                <p class="dm-sub" id="dm-skills-sub"></p>
+              </div>
+              <div class="dm-legend">
+                <span class="dm-legend-item"><span class="dm-swatch" style="background:#0f766e"></span>Core</span>
+                <span class="dm-legend-item"><span class="dm-swatch" style="background:#2563eb"></span>Cloud/Infra</span>
+                <span class="dm-legend-item"><span class="dm-swatch" style="background:#c77a1b"></span>Data/BI</span>
+                <span class="dm-legend-item"><span class="dm-swatch" style="background:#7c3aed"></span>ML/GenAI</span>
+                <span class="dm-legend-item"><span class="dm-swatch" style="background:#0891b2"></span>Process</span>
+              </div>
+            </div>
+            <div class="dm-scroll-x" id="dm-chart-skills-main"></div>
+            <p class="dm-note">Data Engineer (n=1,419) and Data Analyst (n=2,594) show summary percentages cited from <a href="https://prepnplaced.com/" target="_blank" rel="noopener noreferrer nofollow" style="color:var(--teal); font-weight:600;">PrepNPlaced</a> alongside broader range estimates. Business Analyst, Data Scientist, ML Engineer, and AI Engineer show midpoints of publicly reported 2026 range estimates.</p>
+          </div>
+
+          <div class="dm-card">
+            <div class="dm-card-head">
+              <div>
+                <h2>Offer Salary Premiums (India)</h2>
+                <p class="dm-sub">Estimated compensation lift over generalist roles (<a href="https://paymetriclabs.com/" target="_blank" rel="noopener noreferrer nofollow" style="color:var(--teal); font-weight:600;">PayMetric Labs</a> &amp; 2026 tiers).</p>
+              </div>
+            </div>
+            <div id="dm-chart-premiums"></div>
+            <div class="dm-callout" style="margin-top:8px;">
+              <strong>Compounding rule:</strong> Pairing core SQL/Python foundations with production cloud lakehouse (Databricks/Snowflake/Kafka) or GenAI/MLOps (RAG, PyTorch, LangGraph) moves candidates into top-decile GCC and product offers.
+            </div>
+          </div>
+        </div>
+
+        <div class="dm-card">
+          <div class="dm-card-head">
+            <div>
+              <h2>Common Skills Across Official Employers</h2>
+              <p class="dm-sub" id="dm-skills-emp-sub"></p>
+            </div>
+          </div>
+          <div id="dm-chart-skills-emp"></div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 3: EXPERIENCE & SENIORITY ==================== -->
+      <section id="dm-panel-experience" class="dm-panel dm-stack">
+        <div class="dm-grid-2">
+          <div class="dm-card">
+            <div class="dm-card-head">
+              <div>
+                <h2>Market Seniority Distribution (“Fresher Squeeze”)</h2>
+                <p class="dm-sub">Comparing <a href="https://prepnplaced.com/" target="_blank" rel="noopener noreferrer nofollow" style="color:var(--teal); font-weight:600;">PrepNPlaced</a> headline figures against composite Data &amp; AI estimates.</p>
+              </div>
+            </div>
+            <div id="dm-exp-benches"></div>
+            <p class="dm-note">True entry-level openings remain tight across India (~3.7%–4.3% in the general tech corpus). For freshers, <strong>Data Analyst</strong> and <strong>Business Analyst</strong> tracks offer the widest initial door into the ecosystem before pivoting to Data Engineering, DS, or AI/ML.</p>
+          </div>
+
+          <div class="dm-card">
+            <div class="dm-card-head">
+              <div>
+                <h2 id="dm-exp-prog-title">Pay Growth by Experience (LPA Midpoints)</h2>
+                <p class="dm-sub">Synthesized 2026 tier midpoints across experience stages. Switch the global Role filter above to compare.</p>
+              </div>
+              <div class="dm-legend">
+                <span class="dm-legend-item"><span class="dm-swatch" style="background:#64748b"></span>IT Services</span>
+                <span class="dm-legend-item"><span class="dm-swatch" style="background:#2563eb"></span>GCC</span>
+                <span class="dm-legend-item"><span class="dm-swatch" style="background:#0f766e"></span>Product</span>
+              </div>
+            </div>
+            <div class="dm-scroll-x" id="dm-exp-prog"></div>
+            <div class="dm-grid-3" id="dm-exp-stats" style="margin-top:12px;"></div>
+          </div>
+        </div>
+
+        <div class="dm-card">
+          <div class="dm-card-head">
+            <div>
+              <h2>Role-by-Role Seniority Expectations</h2>
+              <p class="dm-sub">Typical experience tilt, fresher accessibility, and direct links to live job search pages.</p>
+            </div>
+          </div>
+          <div class="dm-grid-3" id="dm-exp-role-cards"></div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 4: SALARY & CALCULATOR ==================== -->
+      <section id="dm-panel-salary" class="dm-panel dm-stack">
+        <div class="dm-grid-2">
+          <div class="dm-card">
+            <div class="dm-card-head">
+              <div>
+                <h2 id="dm-sal-tiers-title">3-Tier Compensation Bands (LPA CTC)</h2>
+                <p class="dm-sub">India 2026 synthesized ranges. Change the global Role chip above to switch tracks.</p>
+              </div>
+              <div class="dm-legend">
+                <span class="dm-legend-item"><span class="dm-swatch" style="background:#64748b"></span>IT Services</span>
+                <span class="dm-legend-item"><span class="dm-swatch" style="background:#2563eb"></span>GCC</span>
+                <span class="dm-legend-item"><span class="dm-swatch" style="background:#0f766e"></span>Product / Big Tech</span>
+              </div>
+            </div>
+            <div class="dm-scroll-x" id="dm-chart-sal-tiers"></div>
+            <p class="dm-note">Upper Product/Big Tech bands include variable bonuses and RSU/ESOP grants. Benchmark anchor cited from <a href="https://paymetriclabs.com/" target="_blank" rel="noopener noreferrer nofollow" style="color:var(--teal); font-weight:600;">PayMetric Labs</a>.</p>
+          </div>
+
+          <div class="dm-card">
+            <div class="dm-card-head">
+              <div>
+                <h2 id="dm-sal-cities-title">6-City Range Comparison (LPA)</h2>
+                <p class="dm-sub">Faint bar spans general IT-mid to product/GCC high band; dot marks estimated mid-level anchor.</p>
+              </div>
+            </div>
+            <div class="dm-scroll-x" id="dm-chart-sal-cities"></div>
+            <p class="dm-note">Employer tier matters far more than city: moving from IT Services to a GCC or Product company typically produces a larger pay jump (60%–150%) than relocating between metro hubs.</p>
+          </div>
+        </div>
+
+        <!-- Any-Two-Cities Calculator -->
+        <div class="dm-card">
+          <div class="dm-card-head" style="border-bottom:1px solid var(--line); padding-bottom:12px;">
+            <div>
+              <h2>Interactive 6-City Purchasing Power &amp; Savings Calculator</h2>
+              <p class="dm-sub">Compare any two Indian hubs using New Tax Regime FY 2025–26/26–27 (₹75k std deduction, u/s 87A ₹12L rebate + 4% cess), ₹1,800/mo employee PF, statutory state Professional Tax, and <a href="https://www.numbeo.com/" target="_blank" rel="noopener noreferrer nofollow" style="color:var(--teal); font-weight:600;">Numbeo</a> 2026 rents.</p>
+            </div>
+            <span class="dm-verdict" id="dm-calc-verdict"></span>
+          </div>
+          <div class="dm-grid-calc">
+            <div class="dm-calc-controls">
+              <div class="dm-grid-2" style="gap:10px;">
+                <div class="dm-calc-row">
+                  <label for="dm-calc-city-a" style="font-weight:700; font-size:0.78rem; color:var(--graphite);">City A</label>
+                  <select id="dm-calc-city-a" class="dm-select"></select>
+                </div>
+                <div class="dm-calc-row">
+                  <label for="dm-calc-city-b" style="font-weight:700; font-size:0.78rem; color:var(--graphite);">City B</label>
+                  <select id="dm-calc-city-b" class="dm-select"></select>
+                </div>
+              </div>
+              <div class="dm-calc-row">
+                <div class="dm-calc-label-line">
+                  <label for="dm-calc-ctc-a" id="dm-calc-lbl-a">Hyderabad Offered CTC</label>
+                  <span class="dm-mono" id="dm-calc-val-a">₹21.0 LPA</span>
+                </div>
+                <input type="range" id="dm-calc-ctc-a" class="dm-range" min="4" max="80" step="0.5" value="21">
+              </div>
+              <div class="dm-calc-row">
+                <div class="dm-calc-label-line">
+                  <label for="dm-calc-ctc-b" id="dm-calc-lbl-b">Bengaluru Offered CTC</label>
+                  <span class="dm-mono" id="dm-calc-val-b">₹22.5 LPA</span>
+                </div>
+                <input type="range" id="dm-calc-ctc-b" class="dm-range city-b" min="4" max="80" step="0.5" value="22.5">
+              </div>
+              <div class="dm-calc-row">
+                <span style="font-weight:600; color:var(--graphite);">Housing Tier (Numbeo 2026)</span>
+                <div class="dm-seg">
+                  <button type="button" class="dm-housing-btn active" data-h="1out">1 BHK Outside</button>
+                  <button type="button" class="dm-housing-btn" data-h="1ctr">1 BHK Centre</button>
+                  <button type="button" class="dm-housing-btn" data-h="shared">Shared (⅓ of 3BHK)</button>
+                </div>
+              </div>
+              <div class="dm-calc-row">
+                <div class="dm-calc-label-line">
+                  <label for="dm-calc-life">Monthly Food / Transit / Utils (HYD base)</label>
+                  <span class="dm-mono" id="dm-calc-life-val">₹20,000</span>
+                </div>
+                <input type="range" id="dm-calc-life" class="dm-range" min="8000" max="60000" step="1000" value="20000">
+                <span style="font-size:0.72rem; color:var(--muted);">Scaled automatically by each city’s Numbeo Cost of Living index midpoint relative to Hyderabad (22.65).</span>
+              </div>
+            </div>
+
+            <div class="dm-stack">
+              <div id="dm-calc-visual"></div>
+              <div class="dm-grid-2" id="dm-calc-cards"></div>
+              <div class="dm-callout warn">
+                <strong>Statutory tax note:</strong> Telangana levies active Professional Tax of <strong>₹200/month</strong> (&gt;₹20k/mo). Among these six hubs, only <strong>Noida (Uttar Pradesh)</strong> has <strong>₹0</strong> state Professional Tax. Maharashtra women employees earning ≤₹25,000/mo are exempt. Estimates exclude employer PF, gratuity, and variable bonus/RSU vesting.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6-City Rent & Tax Reference Table -->
+        <div class="dm-card">
+          <div class="dm-card-head">
+            <div>
+              <h2>Housing &amp; Professional Tax Reference (6 Cities)</h2>
+              <p class="dm-sub">Baseline monthly rents (INR) &amp; Cost of Living Index credited to <a href="https://www.numbeo.com/" target="_blank" rel="noopener noreferrer nofollow" style="color:var(--teal); font-weight:600;">Numbeo</a>, paired with statutory state Professional Tax slabs.</p>
+            </div>
+          </div>
+          <div class="dm-scroll-x">
+            <table class="dm-table" style="min-width:720px;">
+              <thead>
+                <tr>
+                  <th>City &amp; State</th>
+                  <th>1 BHK Outside Centre</th>
+                  <th>1 BHK City Centre</th>
+                  <th>Shared (⅓ of 3BHK Out.)</th>
+                  <th>Numbeo CoL Index</th>
+                  <th>State Professional Tax</th>
+                </tr>
+              </thead>
+              <tbody id="dm-cost-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 5: EMPLOYERS ==================== -->
+      <section id="dm-panel-companies" class="dm-panel dm-stack">
+        <div class="dm-card" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;">
+          <div class="dm-seg">
+            <button type="button" class="dm-ctype-btn active" data-ctype="all">All Types</button>
+            <button type="button" class="dm-ctype-btn" data-ctype="Service">IT Services</button>
+            <button type="button" class="dm-ctype-btn" data-ctype="GCC">GCCs / Captives</button>
+            <button type="button" class="dm-ctype-btn" data-ctype="Product">Product / Big Tech</button>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; flex:1; max-width:340px;">
+            <input type="search" id="dm-comp-search" class="dm-input" placeholder="Search company, city, or skill...">
+            <button type="button" class="dm-link-btn" id="dm-comp-reset">Reset</button>
+          </div>
+        </div>
+
+        <div class="dm-grid-3" id="dm-comp-archetypes"></div>
+
+        <div class="dm-card">
+          <div class="dm-card-head">
+            <div>
+              <h2>Top Skills Across Matching Employers</h2>
+              <p class="dm-sub">Live tag counts computed from the filtered directory below.</p>
+            </div>
+          </div>
+          <div id="dm-comp-skills-chart"></div>
+        </div>
+
+        <div class="dm-stack" style="gap:8px;">
+          <div class="dm-table-meta" style="margin:0;">
+            <span id="dm-comp-showing">Showing 52 employers</span>
+            <span><strong>Reported</strong> = publicly cited salary band · <strong>Tier Ref.</strong> = archetype band reference</span>
+          </div>
+          <div class="dm-table-card">
+            <div class="dm-scroll-x">
+              <table class="dm-table">
+                <thead>
+                  <tr>
+                    <th class="sortable" onclick="dmSortCompanies('name')">Company<span id="dm-csort-name"></span></th>
+                    <th class="sortable" onclick="dmSortCompanies('type')">Type<span id="dm-csort-type"></span></th>
+                    <th>Hub Presence</th>
+                    <th class="sortable" onclick="dmSortCompanies('compSort')">Offer / Band (LPA)<span id="dm-csort-compSort"> ▼</span></th>
+                    <th>Key Skills</th>
+                    <th style="text-align:right;">Official Site</th>
+                  </tr>
+                </thead>
+                <tbody id="dm-comp-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 6: APPLY HUB & OFFICIAL PORTALS ==================== -->
+      <section id="dm-panel-apply" class="dm-panel dm-stack">
+        <!-- Live Role × City Apply Hub -->
+        <div class="dm-apply-hub">
+          <div>
+            <h2 id="dm-apply-hub-title" style="margin:0; font-size:1.05rem; color:var(--graphite);">Apply Directly on Source Sites: Data &amp; AI jobs in India</h2>
+            <p class="dm-sub" id="dm-apply-window-note"></p>
+          </div>
+          <div class="dm-apply-buttons" id="dm-apply-hub-btns"></div>
+          <p class="dm-sub" style="margin:0;">
+            To respect source-site terms and avoid republishing third-party listing databases, we do <strong>not</strong> mirror individual job posts here. Every button sends you straight to the original portal or company career page to browse live openings and apply directly.
+          </p>
+        </div>
+
+        <!-- 6x6 Quick-Apply Matrix (always visible for instant redirection) -->
+        <div class="dm-card">
+          <div class="dm-card-head">
+            <div>
+              <h2>6&times;6 Quick-Apply Matrix (All Roles &times; Cities)</h2>
+              <p class="dm-sub">One click straight to filtered listings across Naukri, LinkedIn, Hirist, and Cutshort—automatically respecting your weekly date filter above.</p>
+            </div>
+          </div>
+          <div class="dm-scroll-x" id="dm-matrix-inner"></div>
+        </div>
+
+        <!-- Official Company Career Portals Grid -->
+        <div class="dm-card">
+          <div class="dm-card-head">
+            <div>
+              <h2>Official Employer Career Pages</h2>
+              <p class="dm-sub" id="dm-apply-emp-sub"></p>
+            </div>
+          </div>
+          <div class="dm-emp-grid" id="dm-apply-emp-grid"></div>
+        </div>
+      </section>
+
+      <!-- Copyright, Attribution & Methodology Notice -->
+      <aside class="dm-disclaimer" aria-label="Attribution and copyright notice">
+        <strong>Attribution, Copyright Hygiene &amp; Data Scope (Snapshot Week: Dec 15–22, 2026):</strong>
+        All commentary, layout, CSS, and interactive SVG visualizations on this page are original DataInsideLab work. We do <strong>not</strong> mirror or republish third-party job listing tables, full job descriptions, logos, screenshots, or proprietary report prose—every outbound link (<code style="font-size:0.74rem;">rel="noopener noreferrer nofollow"</code>) redirects directly to the source portal or official employer career site. Company names are used nominatively to identify major employers by hub. Summary statistics are cited with credit to
+        <a href="https://prepnplaced.com/" target="_blank" rel="noopener noreferrer nofollow">PrepNPlaced</a> (2026 Tech Hiring Report headline stats),
+        <a href="https://paymetriclabs.com/" target="_blank" rel="noopener noreferrer nofollow">PayMetric Labs</a> (salary medians &amp; skill premiums),
+        <a href="https://www.numbeo.com/" target="_blank" rel="noopener noreferrer nofollow">Numbeo</a> (cost-of-living index &amp; baseline rents — credited for non-commercial educational use; commercial reuse requires a Numbeo license),
+        and statutory Indian tax/state Professional Tax acts. External links are controlled by their respective sites. To request a correction, updated link, or removal, contact <a href="mailto:hello@datainsidelab.com">hello@datainsidelab.com</a>.
+      </aside>
+    </main>
+
+    <div class="dm-tooltip" id="dm-tooltip" role="tooltip"></div>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 DataInsideLab. All rights reserved.</p>
+      <p><a href="/rss.xml">RSS feed</a> &middot; <a href="https://github.com/Amarnath794" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+    </footer>
+
+    <script src="/projects/job-market-data.js"></script>
+    <script src="/projects/job-market-dashboard.js"></script>
+  </body>
+</html>
